@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchvision
+scikit-learn
+shap
+pandas
+numpy
+PyWavelets
+optuna
+fastapi
+uvicorn
+pydantic
+streamlit
+plotly
+matplotlib
+seaborn
+patool
+rarfile
